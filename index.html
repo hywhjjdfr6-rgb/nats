@@ -76,21 +76,14 @@ footer li{margin:4px 0}
 .toast{border-radius:16px;border-left:0;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);animation:rise .6s 1s both}
 @media(max-width:560px){.hero .wrap{flex-direction:column-reverse;align-items:flex-start;padding-top:36px;padding-bottom:52px}.alert svg{width:84px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
-.toast.hide{animation:none!important;opacity:0;transform:translateY(20px);pointer-events:none;visibility:hidden}
-footer{margin-top:40px;border-radius:0;background:#1a2a5c;padding:40px 0 0;color:#fff}
-.fgrid{display:grid;grid-template-columns:1.3fr 1fr;gap:32px 48px}
-footer h2{font-size:15px;letter-spacing:.8px;text-transform:uppercase;color:#a8c0ff;margin:0 0 14px}
-.big{display:block;margin:0 0 10px;padding:0;background:none;border:0;border-radius:0;font-size:20px;font-weight:700;backdrop-filter:none}
-footer ul{margin:0;padding:0;list-style:none}
-footer .fgrid>div:first-child li{position:relative;padding-left:16px;margin:12px 0;font-size:18px}
-footer .fgrid>div:first-child li:before{content:"\2022";position:absolute;left:0}
-footer .links li{margin:12px 0;font-size:18px}
-footer a{color:#a8c0ff;text-decoration:none}
-footer a:hover{text-decoration:underline}
-.copy{margin-top:36px;padding:22px 0 26px;border-top:1px solid rgba(168,192,255,.2);text-align:center;color:#c3cde6;font-size:15px}
+.toast.hide{animation:none!important;opacity:0;transform:translateY(20px);pointer-events:none;visibility:hidden;display:none!important}
 :root{padding-bottom:0}
-.copy{padding-bottom:calc(26px + env(safe-area-inset-bottom,0px))}
-@media(max-width:640px){.fgrid{grid-template-columns:1fr;gap:22px}footer{padding-top:28px;margin-top:28px}footer h2{font-size:12px;margin-bottom:8px}.big{font-size:16px;margin-bottom:4px}footer .fgrid>div:first-child li,footer .links li{font-size:15px;margin:7px 0}footer .fgrid>div:first-child li{padding-left:14px}.copy{margin-top:22px;padding-top:16px;font-size:12px}}
+footer{font-size:16px;padding:30px 0 0}
+footer h2{font-size:18px}
+.big{font-size:17px!important}
+footer li{margin:5px 0}
+.copy{margin:26px 0 0;padding:16px 0 calc(22px + env(safe-area-inset-bottom,0px));border-top:1px solid rgba(255,255,255,.2);font-size:12px;opacity:.75;text-align:center}
+@media(max-width:560px){footer{font-size:15px}.big{font-size:15px!important}}
 .pic{display:block;width:100%;height:auto;margin-top:16px;border-radius:12px;border:1px solid var(--line);cursor:zoom-in}
 .lb{position:fixed;inset:0;background:rgba(6,23,58,.94);display:none;place-items:center;z-index:20;padding:10px;cursor:zoom-out;overflow:auto}
 .lb.on{display:grid}
@@ -112,24 +105,22 @@ footer a:hover{text-decoration:underline}
 <main><div class="wrap" id="list"></div></main>
 
 <footer><div class="wrap">
-<div class="fgrid">
-<div><h2>Экстренные службы</h2>
-<b class="big">Единый номер экстренных служб — 112</b>
+<h2>ЭКСТРЕННЫЕ СЛУЖБЫ</h2>
+<div class="big"><b>Единый номер экстренных служб — 112</b></div>
 <ul>
 <li>101 — пожарная охрана и спасатели.</li>
 <li>102 — полиция.</li>
 <li>103 — скорая медицинская помощь.</li>
 <li>104 — аварийная газовая служба.</li>
-</ul></div>
-<div><h2>Официальные сайты специальных служб</h2>
-<ul class="links">
+</ul>
+<b>Официальные сайты специальных служб:</b>
+<ul>
 <li><a href="https://mchs.gov.ru/" target="_blank" rel="noopener">МЧС России</a></li>
 <li><a href="https://мвд.рф/" target="_blank" rel="noopener">МВД России</a></li>
 <li><a href="https://www.fsb.ru/" target="_blank" rel="noopener">ФСБ России</a></li>
 <li><a href="https://rosguard.gov.ru/" target="_blank" rel="noopener">Росгвардия</a></li>
-</ul></div>
-</div>
-<div class="copy">© 2026 Террор-Опасность: Знай и Действуй. Все права защищены.</div>
+</ul>
+<p class="copy">© 2026 Террор-Опасность: Знай и Действуй. Все права защищены.</p>
 </div></footer>
 
 <div class="toast" id="toast" role="status"><b>Помните!</b><br>Ваша безопасность — в ваших руках. Знание алгоритмов действий поможет спасти жизнь вам и окружающим.<button aria-label="Закрыть" onclick="this.parentNode.classList.add('hide')">×</button></div>
